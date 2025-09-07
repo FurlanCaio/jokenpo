@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+        img {
+            margin: 40px;
+            cursor: pointer;
+        }
+        img:hover {
+            opacity: 0.8;
+        transform: scale(1.05);
+        transition: all 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pedra, Papel e Tesoura</h1>
+    <img src="Pedra.png" alt="Pedra" width="100px" class="opcao" data-valor="pedra">
+    <img src="Papel.png" alt="Papel" width="100px" class="opcao" data-valor="papel">
+    <img src="Tesoura.png" alt="Tesoura" width="100px" class="opcao" data-valor="tesoura">
+
+    <h2 id="resultado">Clique sobre sua opção</h2>
+    <h3 id="vencedor"></h3>
+
+    <script src="script.js"></script>
+</body>
+</html>
